@@ -2,7 +2,7 @@
 
 A modern, responsive portfolio website showcasing my professional journey, skills, and projects. Built with cutting-edge web technologies for optimal performance and user experience.
 
-🌐 **Live Site**: [https://jsonwang2003.vercel.app](https://jsonwang2003.vercel.app)
+🌐 **Live Site**: [https://jsonwang2003.vercel.app](https://jsonwang.vercel.app)
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fjsonwang2003%2Fjsonwang2003.github.io)
 
