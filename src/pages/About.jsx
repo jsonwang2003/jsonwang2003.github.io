@@ -4,6 +4,8 @@ import { useTheme } from '@mui/material/styles';
 import ExpandMoreIcon from '@mui/icons-material/ExpandMore';
 import ExpandLessIcon from '@mui/icons-material/ExpandLess';
 import SectionTitle from '../components/SectionTitle';
+import skillsData from '../data/skills.json';
+
 
 function About() {
    const theme = useTheme();
@@ -13,23 +15,7 @@ function About() {
    const collapseDuration = '0.2s';
    const transitionTiming = showAllSkills ? expandDuration : collapseDuration;
 
-   const skills = [
-      { skill: "HTML", icon: "/skill_icons/html.png", proficiency: 3, startYear: 2022},
-      { skill: "CSS", icon: "/skill_icons/css.png", proficiency: 3, startYear: 2022 },
-      { skill: "JavaScript", icon: "/skill_icons/javascript.png", proficiency: 3, startYear: 2022 },
-      { skill: "React", icon: "/skill_icons/react.svg", proficiency: 3, startYear: 2024 },
-      { skill: "firebase", icon: "/skill_icons/firebase.png", proficiency: 1, startYear: 2024 },
-      { skill: "Material UI", icon: "/skill_icons/mui.png", proficiency: 3, startYear: 2024 },
-      { skill: "Python", icon: "/skill_icons/python.png", proficiency: 4, startYear: 2023 },
-      { skill: "C++", icon: "/skill_icons/cpp.png", proficiency: 4, startYear: 2022 },
-      { skill: "Java", icon: "/skill_icons/java.png", proficiency: 3, startYear: 2021 },
-      { skill: "Robotics", icon: "/skill_icons/robotics.png", proficiency: 3, startYear: 2020 },
-      { skill: "Robot Operating System (ROS)", icon: "/skill_icons/ros.png", proficiency: 0, startYear: 2024 },
-      { skill: "OpenCV", icon: "/skill_icons/openCV.png", proficiency: 1, startYear: 2025 },
-      { skill: "Arduino", icon: "/skill_icons/arduino.png", proficiency: 1, startYear: 2025 },
-      { skill: "Git", icon: "/skill_icons/git.png", proficiency: 4, startYear: 2024 },
-      { skill: "Docker", icon: "/skill_icons/docker.png", proficiency: 2, startYear: 2024 },
-   ]
+   const skills = skillsData;
 
    const skillComponent = (skill, icon, proficiency, startYear, key) => {
       function skillProficiency(proficiency) {
